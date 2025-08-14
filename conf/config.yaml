@@ -1,0 +1,16 @@
+hash:
+  method: dhash
+  bits: 64
+  hamming_threshold: 6
+embed:
+  model: models/mobilenet-v3-tensorflow2-small-075-224-feature-vector-v1
+  cosine_threshold: 0.95
+  batch_size: 64
+sis:
+  min_set_size: 2
+pack:
+  codec: zlib
+  block_size: 1048576
+bench:
+  cold_runs: 3
+  warm_runs: 5

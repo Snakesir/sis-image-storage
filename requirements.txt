@@ -1,0 +1,31 @@
+# 基础依赖
+numpy>=1.21.0
+Pillow>=8.3.0
+opencv-python>=4.5.0
+PyYAML>=6.0
+tqdm>=4.62.0
+
+# 图像处理
+scikit-image>=0.18.0
+
+# 机器学习后端（按优先级排序）
+# 1. TFLite Runtime (推荐)
+tflite-runtime>=2.8.0
+
+# 2. TensorFlow CPU (TFLite不可用时的回退)
+tensorflow-cpu>=2.8.0
+
+# 3. ONNX Runtime (TensorFlow不可用时的回退)
+onnxruntime>=1.10.0
+
+# 增量编码支持
+# 优先安装bsdiff4（xdelta3的替代方案）
+bsdiff4>=1.2.0
+
+# 性能加速（可选）
+faiss-cpu>=1.7.0
+
+# 开发工具（可选）
+pytest>=6.2.0
+black>=21.0.0
+flake8>=3.9.0
